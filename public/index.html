@@ -1,8 +1,3 @@
-<?php
-require_once __DIR__ . '/config/database.php';
-$pdo = Database::getConnection();
-$dbDriver = Database::getDriver();
-?>
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -218,7 +213,7 @@ $dbDriver = Database::getDriver();
                         <span>Logout</span>
                     </button>
                 </div>
-                <span id="dbDriverBadge" class="hidden"><?php echo htmlspecialchars($dbDriver); ?></span>
+                <span id="dbDriverBadge" class="hidden">memory</span>
             </div>
         </aside>
 
